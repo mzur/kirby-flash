@@ -32,7 +32,7 @@ Install with composer:
 ```bash
 # Kirby v2
 composer require mzur/kirby-flash:^1.0
-# Kirby v3
+# Kirby v3 and newer
 composer require mzur/kirby-flash:^2.0
 ```
 
@@ -117,6 +117,7 @@ The `flash()` helper method can be called with an optional third parameter, a bo
 ```php
 flash('message', 'Message for redirect'); // Keep for next request
 flash('message', 'Message for this response', true); // Keep only for current request
+```
 
 ## Session Key
 
